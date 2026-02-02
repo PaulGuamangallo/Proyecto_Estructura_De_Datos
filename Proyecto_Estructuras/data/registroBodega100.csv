@@ -1,0 +1,101 @@
+id,Tamanio_Caja,Descripcion,Peso,Fecha_Arribo,Fecha_Entrega,Cliente,Ruta_Entrega,Prioridad,Calificacion
+4291,Pequenio,Hogar,12,20260127,20260203,"Sexton, Patterson and Jones",Oeste,2,2.74
+6935,Grande,Herramientas,16,20260126,20260128,Ferguson Group,Este,1,4.96
+7938,Grande,Libros,16,20260123,20260127,Smith-Stephens,Este,2,4.7
+6970,Pequenio,Hogar,23,20260127,20260130,"Lynch, Greene and Sanchez",Norte,2,4.85
+4169,Grande,Ropa,17,20260128,20260129,"Harrington, Terry and Gonzalez",Norte,1,3.58
+9980,Extra Grande,Herramientas,5,20260128,20260129,Smith PLC,Sur,1,1.35
+7617,Mediano,Hogar,5,20260128,20260201,Foster-Greene,Sur,1,1.33
+8871,Mediano,Juguetes,16,20260125,20260201,Short PLC,Oeste,2,1.89
+8377,Pequenio,Herramientas,24,20260128,20260131,Kent Inc,Norte,1,4.4
+2092,Grande,Juguetes,17,20260129,20260131,Bryan PLC,Este,2,3.43
+5050,Extra Grande,Herramientas,16,20260124,20260128,Matthews Group,Este,2,3.88
+5928,Extra Grande,Ropa,17,20260124,20260129,Anderson Inc,Sur,2,3.26
+2328,Pequenio,Libros,19,20260123,20260129,Soto-Sanders,Oeste,1,3.54
+3228,Extra Grande,Ropa,3,20260127,20260128,Brown-Wiley,Oeste,1,3.31
+3908,Pequenio,Electronicos,7,20260128,20260130,Thompson-Gonzales,Este,1,3.88
+5699,Grande,Ropa,19,20260125,20260129,"Vasquez, Mills and Hebert",Oeste,2,2.99
+1877,Pequenio,Herramientas,19,20260127,20260201,Garner-Carlson,Oeste,1,3.14
+6480,Grande,Juguetes,5,20260126,20260131,Rose LLC,Oeste,2,1.93
+3092,Grande,Electronicos,6,20260126,20260130,Brooks Inc,Este,1,3.97
+7981,Extra Grande,Juguetes,15,20260124,20260125,Blackwell-Lucero,Este,1,2.33
+1764,Pequenio,Libros,21,20260123,20260128,Shepherd-Allen,Oeste,1,4.6
+8254,Extra Grande,Electronicos,8,20260129,20260201,Fowler-Jordan,Este,1,1.29
+7962,Pequenio,Hogar,14,20260127,20260203,Ellis and Sons,Oeste,1,2.0
+5585,Grande,Juguetes,23,20260125,20260131,Marquez Inc,Este,1,2.72
+5420,Grande,Ropa,23,20260128,20260131,Humphrey-Walker,Norte,1,2.43
+5369,Extra Grande,Ropa,23,20260127,20260128,Clark Ltd,Este,1,1.39
+1569,Mediano,Juguetes,8,20260125,20260126,"Olson, Whitehead and Hoffman",Sur,2,1.47
+3022,Mediano,Juguetes,2,20260127,20260128,Barker Group,Sur,2,2.56
+8379,Extra Grande,Electronicos,8,20260123,20260130,Martin-Blankenship,Sur,1,3.8
+4958,Mediano,Herramientas,21,20260129,20260201,Brown Group,Norte,2,2.67
+2253,Extra Grande,Electronicos,18,20260123,20260127,Lopez-Reed,Norte,1,1.31
+8865,Extra Grande,Ropa,9,20260128,20260129,Martinez-Rojas,Este,2,1.42
+8528,Extra Grande,Herramientas,4,20260125,20260128,"Lewis, Meyers and Clark",Sur,2,1.97
+1856,Extra Grande,Hogar,9,20260123,20260127,"Robbins, Fritz and Oconnor",Oeste,2,3.81
+4193,Grande,Electronicos,13,20260127,20260202,Pruitt-Nguyen,Norte,1,3.41
+4073,Pequenio,Libros,8,20260128,20260204,Hughes-Hensley,Norte,1,2.26
+2036,Mediano,Ropa,9,20260124,20260128,"Parker, Choi and Cline",Norte,1,4.96
+2455,Pequenio,Electronicos,5,20260128,20260203,Carter-Patterson,Sur,2,1.74
+4758,Grande,Juguetes,18,20260125,20260126,"Davis, Adams and Bell",Norte,1,1.66
+7634,Grande,Ropa,15,20260128,20260203,"Davidson, Martin and Allen",Este,2,2.57
+4642,Pequenio,Electronicos,9,20260123,20260128,Barnett-Lynn,Este,2,2.79
+9064,Pequenio,Herramientas,10,20260126,20260127,Hayes-Ross,Este,2,2.99
+6391,Grande,Herramientas,14,20260128,20260130,"Davis, Rose and Weber",Este,2,4.6
+7356,Grande,Electronicos,9,20260124,20260129,"Sandoval, Dean and Taylor",Sur,2,4.23
+8999,Pequenio,Hogar,21,20260126,20260202,Ray-Woodard,Este,2,2.08
+5358,Grande,Juguetes,2,20260124,20260126,Hughes-Walker,Este,2,1.47
+7674,Pequenio,Hogar,12,20260126,20260201,Parker LLC,Sur,2,4.23
+8204,Mediano,Juguetes,18,20260125,20260127,Hayes Group,Sur,2,1.96
+8131,Grande,Electronicos,24,20260125,20260130,"Morris, Gonzalez and Flores",Sur,2,2.04
+1294,Extra Grande,Herramientas,11,20260123,20260129,Cole-Roberts,Sur,2,4.23
+2231,Extra Grande,Hogar,11,20260127,20260131,Huff and Sons,Norte,2,2.08
+8142,Grande,Hogar,9,20260127,20260202,Morris PLC,Oeste,2,1.94
+5577,Extra Grande,Ropa,12,20260127,20260201,Travis-Hansen,Sur,1,3.13
+3950,Pequenio,Electronicos,9,20260124,20260128,"Cox, Wallace and Chapman",Este,2,3.68
+5898,Mediano,Libros,19,20260123,20260125,"Nichols, Levy and Carlson",Norte,1,4.25
+3334,Grande,Ropa,15,20260126,20260202,"Pearson, Torres and Brock",Norte,2,4.67
+4334,Extra Grande,Ropa,4,20260125,20260130,Jones Ltd,Sur,1,4.31
+7117,Extra Grande,Libros,9,20260127,20260201,Chapman LLC,Sur,2,4.08
+3208,Pequenio,Libros,10,20260126,20260202,Parker-Brown,Este,2,4.15
+7024,Mediano,Juguetes,4,20260129,20260204,Vance-Duarte,Este,2,1.91
+1197,Pequenio,Ropa,3,20260129,20260204,Dean-Howard,Oeste,1,2.31
+3021,Pequenio,Hogar,4,20260128,20260130,Newton-Martin,Sur,1,4.56
+9370,Mediano,Electronicos,19,20260127,20260203,Bennett PLC,Norte,2,2.9
+1553,Extra Grande,Ropa,22,20260129,20260130,Reed Group,Norte,2,2.93
+1738,Extra Grande,Herramientas,9,20260123,20260130,"Warren, Shelton and White",Norte,2,2.47
+5023,Extra Grande,Hogar,10,20260127,20260130,Torres and Sons,Oeste,2,3.5
+6504,Pequenio,Hogar,5,20260123,20260125,Lee and Sons,Norte,2,4.15
+7349,Grande,Juguetes,20,20260125,20260128,Ellis Inc,Oeste,1,1.78
+5614,Grande,Electronicos,7,20260123,20260128,Smith Ltd,Oeste,1,3.62
+7104,Pequenio,Libros,20,20260128,20260129,"Gomez, Brown and Young",Norte,2,1.82
+1781,Grande,Electronicos,15,20260129,20260131,"Ortiz, Mason and Holt",Oeste,1,3.29
+1335,Grande,Electronicos,5,20260123,20260126,"Scott, Ayala and Henderson",Este,1,4.09
+3054,Pequenio,Ropa,1,20260126,20260128,Bean PLC,Sur,1,2.41
+6479,Pequenio,Electronicos,19,20260129,20260204,Smith and Sons,Norte,2,1.55
+2202,Extra Grande,Herramientas,6,20260126,20260202,Moore-Sanchez,Oeste,1,4.39
+1609,Mediano,Hogar,13,20260123,20260129,Ferguson Inc,Oeste,2,4.66
+5231,Extra Grande,Juguetes,21,20260127,20260202,Jones Ltd,Oeste,1,1.35
+9111,Mediano,Libros,21,20260129,20260201,"Booth, Stanley and Baxter",Sur,1,2.62
+3430,Grande,Ropa,7,20260125,20260131,Evans Ltd,Norte,1,1.4
+8051,Extra Grande,Electronicos,13,20260123,20260125,Carney-Brady,Oeste,1,4.16
+2099,Grande,Hogar,2,20260128,20260204,Mathews-Johnson,Sur,1,2.78
+4623,Mediano,Hogar,5,20260124,20260125,Sanford Inc,Norte,2,1.55
+3992,Extra Grande,Libros,8,20260129,20260204,Floyd-Cline,Sur,1,2.88
+7773,Pequenio,Electronicos,18,20260126,20260131,Brown-Bryant,Norte,1,3.38
+8182,Grande,Ropa,23,20260123,20260126,Hardy Group,Sur,2,4.69
+1162,Extra Grande,Libros,22,20260123,20260128,Edwards-Alexander,Norte,1,4.57
+9643,Grande,Herramientas,2,20260127,20260131,Mckenzie PLC,Este,2,3.93
+3539,Grande,Electronicos,20,20260126,20260131,Davis Group,Sur,2,4.0
+6569,Grande,Electronicos,9,20260127,20260130,"Bell, Boone and Everett",Sur,2,4.91
+4588,Mediano,Libros,20,20260127,20260131,"Navarro, Tyler and Hernandez",Oeste,2,4.46
+6141,Grande,Ropa,15,20260124,20260127,Hansen Ltd,Este,1,4.7
+5949,Grande,Juguetes,9,20260124,20260130,Bender PLC,Oeste,2,4.52
+2881,Grande,Ropa,14,20260123,20260124,Campbell-Farrell,Norte,1,4.58
+9880,Extra Grande,Herramientas,16,20260128,20260130,"Smith, Kramer and Martinez",Oeste,1,1.28
+6725,Mediano,Electronicos,22,20260123,20260124,Richardson-Tucker,Este,1,1.78
+6439,Grande,Libros,6,20260124,20260126,Friedman-Mitchell,Norte,1,2.27
+6605,Mediano,Electronicos,13,20260123,20260127,Cox-Krause,Este,2,3.24
+8242,Pequenio,Ropa,12,20260127,20260129,"Werner, Parker and Knapp",Oeste,1,1.27
+1243,Pequenio,Herramientas,8,20260123,20260130,Rivera LLC,Este,2,3.21
+1291,Grande,Hogar,24,20260124,20260125,Braun Inc,Sur,2,3.99

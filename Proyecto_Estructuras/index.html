@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Bodega - Registro Real</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="banner">
+            <h1>📦 Ordenamiento de Bodega</h1>
+            <p>Panel de Control - Dataset: registroBodega.csv</p>
+        </header>
+
+        <main class="dashboard">
+            <section class="panel panel-left">
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="openTab(event, 'original')">📦 Dataset Original</button>
+                    <button class="tab-btn" onclick="openTab(event, 'ordenado')">✅ Dataset Ordenado</button>
+                </div>
+
+                <div id="original" class="tab-content active">
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Descripción</th>
+                                    <th>Tamaño</th>
+                                    <th>Peso</th>
+                                    <th>Arribo</th>
+                                    <th>Ruta</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tbody-orig"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="ordenado" class="tab-content">
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Descripción</th>
+                                    <th>Tamaño</th>
+                                    <th>Peso</th>
+                                    <th>Arribo</th>
+                                    <th>Ruta</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tbody-sort"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel panel-right">
+                <div class="config-zone">      
+                    
+                    <button class="btn-primary" onclick="ejecutarSort()">🚀 Ejecutar Simulacion</button>
+                    <p id="criterio-text"></p>
+                    <div class="python-box">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" class="python-anim" alt="Python">
+                        <p id="status-text">Listo para procesar</p>
+                    </div>
+                   
+                </div>
+            </section>
+
+            <section class="panel panel-bottom">
+                <h3>📊 Comparativa de Rendimiento</h3>
+                <div class="chart-wrapper">
+                    <canvas id="graficaMetricas"></canvas>
+                </div>
+            </section>
+            
+            <section class = "panel panel-tabla-comparativa">
+                <h2>📊 Comparativa de Rendimiento</h2>
+                <div class="tabla-div">
+                    <table >
+                    <thead>
+                        <tr>
+                            <th>Cantidad (n)</th>
+                            <th>Algoritmo</th>
+                            <th>Tiempo (s)</th>
+                            <th>Memoria (KB)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-comparativas"></tbody>
+                </table>
+                </div>
+                
+            </section>
+
+            
+        </main>
+    </div>
+    <script src="scripts/js/mostrarDataset.js"></script>        
+</body>
+</html>

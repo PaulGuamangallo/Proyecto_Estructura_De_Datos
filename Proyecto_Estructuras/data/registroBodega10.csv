@@ -1,0 +1,11 @@
+id,Tamanio_Caja,Descripcion,Peso,Fecha_Arribo,Fecha_Entrega,Cliente,Ruta_Entrega,Prioridad,Calificacion
+9162,Mediano,Hogar,22,20260127,20260128,"Gomez, Campbell and Bean",Sur,1,3.45
+1813,Grande,Electronicos,7,20260128,20260129,"Werner, Warren and Salazar",Norte,1,1.85
+1149,Pequenio,Herramientas,9,20260128,20260130,"Smith, Thompson and Brown",Norte,2,3.56
+8009,Grande,Hogar,20,20260124,20260130,"Bauer, Chandler and Harris",Norte,2,4.17
+1012,Extra Grande,Juguetes,10,20260126,20260201,Lee-Ibarra,Este,1,2.01
+4192,Grande,Hogar,1,20260127,20260202,"Crane, Martinez and Kirk",Norte,2,4.14
+2641,Mediano,Ropa,20,20260125,20260127,Perez Inc,Este,2,2.22
+7661,Grande,Libros,1,20260123,20260125,Juarez-Hale,Norte,2,4.19
+7471,Grande,Ropa,17,20260129,20260130,"Lopez, Shaw and Lewis",Sur,2,1.74
+8847,Extra Grande,Juguetes,23,20260129,20260204,Fowler and Sons,Este,1,1.22
